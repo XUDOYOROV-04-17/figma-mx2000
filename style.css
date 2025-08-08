@@ -1,0 +1,581 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f8f6;
+    color: #333;
+}
+
+.main-header {
+    text-align: center;
+    padding: 110px 20px;
+    background-color: #e8f3eb;
+}
+
+.main-header h1 {
+    color: #4e8058;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 18px;
+    color: #555;
+}
+
+.service-block {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 30px auto;
+    max-width: 1000px;
+    background-color: #fff;
+    border-radius: 12px;    
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.service-block img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.service-block .text {
+    padding: 30px;
+    flex: 1;
+}
+
+.service-block .text h2 {
+    color: #4e8058;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-block .text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #e8f3eb;
+}
+
+.btn {
+    background-color: #72b484;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #619d71;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .service-block {
+        flex-direction: column;
+    }
+    .service-block img {
+        max-width: 100%;
+    }
+    .service-block .text {
+        padding: 20px;
+    }
+}
+
+.main-header {
+    height: 400px;
+    background-image: url('imgs/dada_design-fgdgwgmT1b4-unsplash.png'); /* Rasm manzili */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    color: white;
+}
+
+.main-header .overlay {
+    background-color: rgba(0, 0, 0, 0.4); /* qora yarim shaffof qatlam */
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.main-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 18px;
+    margin: 0;
+}
+
+
+.main-header {
+    height: 400px;
+    background-image: url('imgs/dada_design-fgdgwgmT1b4-unsplash.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;           /* Vertikal joylashuv: markazda */
+    justify-content: flex-start;   /* Chapga joylash */
+    text-align: left;              /* Matnni chapga yo‘naltirish */
+    position: relative;
+    color: white;
+    padding-left: 60px;            /* Chapdan masofa */
+    padding-right: 20px;
+}
+
+.main-header .overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;              /* Matn blokining eni */
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin-top: -300px; /* ← yuqoriga ko‘taradi */
+}
+
+.main-header .overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    transform: translateY(-30px); /* ← yuqoriga ko‘taradi */
+}
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+.hero {
+  background: url('your-image.jpg') no-repeat center center;
+  background-size: cover;
+  padding: 60px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-title {
+  color: #f4502b;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  font-size: 16px;
+  color: #f0f0f0;
+}
+
+.btn-call {
+  padding: 12px 24px;
+  background-color: #fff;
+  color: #333;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.trust {
+  padding: 40px 20px;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+.trust-title {
+  color: #7caa42;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.trust p {
+  max-width: 800px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+
+.btn-project {
+  margin-top: 30px;
+  padding: 14px 28px;
+  background-color: #d4e6cb;
+  color: #2f4223;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ 
+
+
+
+
+.hero {
+  background-image: url('imgs/joanna-kosinska-0CQfTLOVTPU-unsplash.png'); /* rasm yo‘lini shu yerga yozing */
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: #333;
+  position: relative;
+}
+
+/* ixtiyoriy: yarim shaffof oq overlay, agar matn o‘qilishi qiyin bo‘lsa */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  color: #f4502b;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: black;
+}
+
+.hero-button {
+  background-color: black;
+  border: 2px solid #7caa42;
+  color: white;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.team-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 24px;
+  color: #5c704d;
+  margin-bottom: 30px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.stat-item {
+  max-width: 250px;
+}
+
+.stat-item h3 {
+  font-size: 36px;
+  color: #94a875;
+  margin-bottom: 10px;
+}
+
+.stat-item p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.team-members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.member img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.member h4 {
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.member p {
+  font-size: 14px;
+  color: #555;
+}
+
+.green-box {
+  /* background-color: rgba(0, 0, 0, 0.5);  <-- buni olib tashlang yoki comment qiling */
+  background: none; /* <-- fonni yo'q qiladi */
+}
+
+.green-box {
+  background-color: transparent;
+}
+.green-box {
+  opacity: 1; /* pastroq qiymat bo‘lsa, ustidagi hamma narsa xira ko‘rinadi */
+}
+.green-box {
+  background: none;        /* Orqa fon yo'q */
+  opacity: 1;              /* To‘liq ko‘rinadi */
+  color: #2e7d32;          /* Yashil rangli matn */
+  padding: 20px;
+}
+.green-box::before {
+  display: none;
+}
+
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.eco-trend {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.eco-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.eco-text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.eco-text h2 {
+  color: #648b38;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.eco-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.terms {
+  position: relative;
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fefefe;
+}
+
+.terms h2 {
+  color: #5c8c3c;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.terms p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.terms h3 {
+  color: #003366;
+  font-size: 16px;
+  margin-bottom: 20px;
+  text-decoration: underline;
+}
+
+.terms ol {
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.terms ol li {
+  margin-bottom: 15px;
+  list-style: none;
+  position: relative;
+  
+}
+
+.terms ol li::before {
+  content: "⬇️";
+  position: absolute;
+  left: -25px;
+  top: 2px;
+}
+
+.terms a {
+  color: #0077cc;
+  text-decoration: underline;
+}
+
+.consult-button {
+  background-color: #e0f0d9;
+  color: #1a1a1a;
+  font-weight: bold;
+  border: none;
+  padding: 14px 30px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.leaf-img {
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 150px;
+  z-index: -1;
+}
+
+.plant-img {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  width: 120px;
+  z-index: -1;
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Услуги */
+.care-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.care-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.care-text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.care-text h2 {
+  color: #5c8c3c;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* FAQ */
+.faq {
+  background-color: #f9f9f9;
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.faq h3 {
+  color: #5c8c3c;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  margin-bottom: 30px;
+}
+
+.question {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.answer {
+  margin: 0;
+  color: #444;
+}
+.footer {
+  color: green;
+}
